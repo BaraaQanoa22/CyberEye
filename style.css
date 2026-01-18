@@ -1,0 +1,760 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    width: 100%;
+    height: 100vh;
+
+    background-size: cover;
+    background-position: center;
+}
+
+section nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+    background: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+section nav .logo {
+    font-size: 30px;
+    color: #4a19b4;
+    margin: 5px 0;
+    cursor: pointer;
+    position: relative;
+   
+
+}
+
+section nav .logo span {
+    color: #6c14d0;
+    text-decoration: underline;
+}
+
+section nav ul {
+    list-style: none;
+}
+
+section nav ul li {
+    display: inline-block;
+    margin: 5px 15px;
+}
+
+section nav ul li a {
+    text-decoration: none;
+    color: black;
+    transition: 0.2s;
+}
+
+section nav ul li a:hover {
+    color:  #4a19b4;
+}
+
+
+section nav .icons i {
+    margin: 0 4px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+section nav .icons i:hover {
+    color:  #4a19b4;
+}
+section li label{
+    color:  #4a19b4;
+}
+
+section .main .main-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+section .main .main-content .main-text h1 {
+    font-size: 80px;
+    line-height: 70px;
+    font-family: pyxidium quick;
+    background: linear-gradient(to right,  #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    top: 100px;
+    left: 5%;
+}
+
+section .main .main-content .main-text h1 span {
+    font-size: 70px;
+    background: linear-gradient(to right,  #4a19b4, #863fd7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+section .main .main-content .main-text p {
+    width: 600px;
+    text-align: justify;
+    line-height: 21px;
+    position: relative;
+    top: 120px;
+    left: 5%;
+
+}
+
+section .main .main-content .main-image img {
+    width: 550px;
+    position: relative;
+    left: 20px;
+    top: 150px;
+    border-radius: 50%;
+    
+}
+
+section .main .social-icon {
+    position: absolute;
+    top: 50%;
+    left: 98%;
+    transform: translate(-50%, -50%);
+    font-size: 19px;
+}
+
+section .main .social-icon i {
+    margin: 8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+section .main .social-icon i:hover {
+    color:  #4a19b4;
+}
+
+section .main .button {
+    position: absolute;
+    left: 6%;
+    padding: 10px 20px;
+    border-radius: 30px;
+    top: 60%;
+    background: linear-gradient(to right, #5a22d3, #ad77ec);
+
+}
+
+section .main .button a {
+    color: white;
+    text-decoration: none;
+
+}
+
+
+section .main .button i {
+    color: white;
+    margin-left: 5px;
+    transition: 0.3s;
+
+}
+
+section .main .button:hover i {
+    transform: translate(6px);
+
+}
+
+/* galary*/
+
+.containar{
+    margin: auto;
+    position: relative;
+    width: 50%;
+    align-items: center;
+    
+}
+.con h1{
+    margin: 35px;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+
+    background: linear-gradient(to right, #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+
+
+.dot{
+    height: 15px;
+    width: 15px;
+    background-color: #bbb;
+    display: inline-block;
+    border-radius: 50%;
+    cursor: pointer;
+    
+}
+.active_dot{
+    background-color: #717171;
+}
+.mySlides img{
+    width: 600px; height: 400px;
+    
+}
+
+
+
+
+/*road map*/
+.roadmap {
+    width: 80%;
+    margin: auto;
+  }
+  .roadmap h1{
+    margin: 35px;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+
+    background: linear-gradient(to right, #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .step {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #9fb5e5;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+    
+  }
+  .step h2{
+    margin: 0;
+    font-size: 22px;
+  }
+  .step p{
+    margin-top: 6px;
+  font-size: 14px;
+  color: #000;
+  max-width: 600px;
+  }
+  
+  
+  .roadmap a{
+    text-decoration: none;
+    padding: 10px 15px;
+    background: #5a22d3;
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+    white-space: nowrap;
+    display: flex;
+    
+  }
+ 
+
+
+
+/*courses*/
+.courses {
+    width: 100%;
+    height: 360vh;
+    padding: 25px 0;
+}
+
+.courses h1 {
+    margin: 35px;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+
+    background: linear-gradient(to right, #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+.courses .box {
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 25px 0;
+}
+
+.courses .box .card {
+    width: 290px;
+    height: 440px;
+    box-shadow: 0 0 8px #4a19b4;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px 20px;
+    background: #f6f6f6;
+
+}
+
+.courses .box .card .small-card {
+    display: flex;
+    flex-flow: column;
+    position: absolute;
+    margin: 10px 0;
+    transform: translate(-20px);
+    transition: 0.3s;
+    opacity: 0;
+}
+
+.courses .box .card:hover .small-card {
+    transform: translate(2px);
+    cursor: pointer;
+    opacity: 1;
+}
+
+
+
+
+.courses .box .card .image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.courses .box .card .image img {
+    width: 150px;
+    border-radius: 5px;
+    margin: 15px 0;
+    transition: 0.3s;
+
+
+
+}
+
+.courses .box .card:hover .image img {
+    transform: scale(1.1);
+}
+
+.courses .box .card .small-card i {
+    width: 35px;
+    height: 35px;
+    border-radius: 5px;
+    font-size: 18px;
+    margin: 2px 0;
+    line-height: 40px;
+    border: 2px solid #999999;
+    transition: 0.2s;
+
+}
+
+
+.courses .box .card .small-card i:hover {
+    color: #4a19b4;
+
+
+}
+
+.courses.box .card .courses-text h2 {
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.courses p {
+    color: #919191;
+    line-height: 21px;
+    margin: 8px 0;
+
+}
+
+.courses h3 {
+    margin: 5px 0;
+
+}
+
+.courses .courses-star {
+    color: orange;
+    margin-bottom: 19px;
+    cursor: pointer;
+}
+
+.courses .btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #5a22d3, #270f43);
+    color: white;
+    
+}
+
+
+/*external*/
+  .ex h1 {
+    margin: 35px;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+
+    background: linear-gradient(to right, #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+  }
+
+  .external {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .external .card {
+    background: #f4f4f4;
+    border: 2px solid #220281;
+    border-radius: 10px;
+    width: 200px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+  }
+
+  .external .card:hover {
+    background: #060562;
+    transform: scale(1.05);
+    color: white;
+  }
+
+ .external .card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+
+  .external.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #00ffcc;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+
+ .external .card a:hover {
+    background: #00cc99;
+  }
+
+
+/* About */
+.about {
+    width: 100%;
+    height: 100vh;
+    padding: 35px 0;
+
+}
+
+.about h1 {
+    font-size: 60px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+
+}
+
+.about h1 span {
+    background: linear-gradient(to right, #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-left: 15px;
+
+}
+
+.about .about-main {
+    position: relative;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about .about-main .about-image{
+    display: flex;
+    margin-top: 50px;
+}
+
+.about .about-main .about-image .about-small-image{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 15px;
+
+}
+.about .about-main .about-image .about-small-image img{
+    height: 92px;
+    margin: 5px 0;
+    cursor: pointer;
+    background: linear-gradient(to right, #4a19b4, #6c14d0);
+    display: block;
+    border-radius: 6px;
+    padding: 5px 5px;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+    opacity: 0.8;
+    transition: 0.3s;
+
+
+}
+.about .about-main .about-image .about-small-image img:hover{
+    opacity:1 ;
+
+}
+.about .about-main .image-contaner{
+    padding: 10px;
+    display: flex;
+}
+
+.about .about-main .image-contaner img{
+    border: 3px  solid #6c14d0;
+    border-radius: 20px;
+    height: 430px;
+    padding: 30px;
+    box-shadow: 0 0 8px #6c14d0;
+
+}
+.about .about-main .about-text{
+    margin-top: 45px;
+}
+
+.about .about-main .about-text p{
+    background: linear-gradient(to left, #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 22px;
+    width: 600px;
+    text-align: justify;
+    padding: 25px 30px ;
+    border: 2px solid #4a19b4 ;
+    border-radius: 20px;
+    box-shadow: 0 0 8px #4a19b4;
+
+
+}
+
+
+
+
+/*review*/
+
+
+
+.review{
+    width: 100%;
+    height: 100vh;
+    padding-top: 80px;
+
+}
+.review h1{
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.review h1 span{
+    background: linear-gradient(to right, #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-left: 15px;
+
+
+}
+.review .review-box{
+    width: 95%;
+    position: relative;
+    top:7%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+.review .profile .profile-image{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 5px 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+.review .profile .profile-image:hover {
+    transform: scale(1.2);
+}
+
+.review .review-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+
+}
+
+.review .profile{
+    display: flex;
+    align-items: center;
+}
+
+.review .review-box .review-card{
+    width: 500px;
+    background: #f3f1f1;
+    border-radius: 5px;
+    padding: 20px 25px;
+    margin: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+
+}
+
+.review .review-box .review-card .card-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.review .review-box .review-card .card-top .profile .name{
+    margin-left: 20px;
+    line-height: 22px;
+}
+
+.review .review-box .review-card .card-top .profile .name strong{
+    font-size: 20px;
+}
+
+.review .review-box .review-card .card-top .profile .name .like i{
+color: orange;
+display: inline-block;
+font-size: 12px;
+
+}
+
+.review .review-box .review-card .comment p{
+    text-align: justify;
+    line-height: 22px;
+    margin-top: 15px;
+}
+
+
+
+
+/*contact*/
+
+ 
+.contact{
+    background: #041a4b;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #25065f;
+    transition: 0.3s;
+    color: white;
+    
+}
+.c h1{
+    margin: 35px;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+
+    background: linear-gradient(to right, #4a19b4, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+.contact .link{
+    margin: 10px;
+    display: flex
+;
+    padding: 10px;
+}
+.contact .social-btn {
+    display: flex
+    ;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 30px;
+        height: 30px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        
+        color: white;
+        
+        border-radius: 50%;
+        margin-bottom: 6px;
+}
+.contact a{
+    text-decoration: none;
+}
+
+.contact .social-btn i {
+    font-size: 15px;
+}
+
+/* ألوان كل شبكة */
+ .contact.social-btn.phone {
+    background-color: green;
+}
+
+.contact.social-btn.google {
+    background-color: #b84f45;
+}
+
+
+.contact.social-btn.facebook {
+    background-color: #3b5998;
+}
+
+
+.contact.social-btn.linkedin {
+    background-color: #5860d5;
+}
+
+.contact.con{
+    padding: 10px;
+    color: #fff;
+}
